@@ -46,7 +46,7 @@
 			<key code="3" output="ত"/>
 			<key code="4" output="হ"/>
 			<key code="5" output="গ"/>
-			<key code="6" output="য়"/>
+			<key code="6" output="য়"/>
 			<key code="7" output="শ"/>
 			<key code="8" output="চ"/>
 			<key code="9" output="আ"/>
@@ -151,14 +151,14 @@
 			<key code="4" output="ঃ"/>
 			<key code="5" output="ঘ"/>
 			<key code="6" output="য"/>
-			<key code="7" output="ঢ়"/>
+			<key code="7" output="ঢ়"/>
 			<key code="8" output="ছ"/>
 			<key code="9" output="ঋ"/>
 			<key code="11" output="ভ"/>
 			<key code="12" output="ধ"/>
 			<key code="13" output="ঊ"/>
 			<key code="14" output="ঈ"/>
-			<key code="15" output="ড়"/>
+			<key code="15" output="ড়"/>
 			<key code="16" output="ঐ"/>
 			<key code="17" output="ঠ"/>
 			<key code="18" output="!"/>

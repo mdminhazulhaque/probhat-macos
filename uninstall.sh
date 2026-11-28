@@ -1,16 +1,14 @@
 #!/bin/sh
-
-set -e
+# Remove Probhat from /Library/Keyboard Layouts.
+set -eu
 
 DEST="/Library/Keyboard Layouts"
 
-if [ ! -d "$DEST" ]; then
-    echo "Error: $DEST does not exist"
-    exit 1
-fi
+for f in Probhat.keylayout Probhat.icns; do
+    if [ -e "$DEST/$f" ]; then
+        echo "Removing $DEST/$f"
+        sudo rm -f -- "$DEST/$f"
+    fi
+done
 
-cd "$DEST"
-sudo rm -f Probhat.keylayout
-sudo rm -f Probhat.icns
-
-echo "Probhat keyboard layout uninstalled successfully. Please reboot to apply changes."
+echo "Done. Log out and back in (or reboot) to apply changes."

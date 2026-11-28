@@ -47,63 +47,25 @@ This implementation is a custom XML-based layout for macOS, derived from the ori
 
 ## 🚀 Installation
 
-> **Tested up to macOS 15 Sequoia**
-
-### Method 1: Download & Inspect (Recommended)
+> **Tested up to macOS 27.3**
 
 ```bash
-# Download the installation script
-curl -O https://raw.githubusercontent.com/mdminhazulhaque/probhat-macos/master/install.sh
-
-# Inspect the script (optional but recommended)
-cat install.sh
-
-# Run the installer
-sudo bash install.sh
+git clone https://github.com/mdminhazulhaque/probhat-macos.git
+cd probhat-macos
+./install.sh
 ```
 
-### Method 2: One-Line Install
+Copies the layout from the cloned repo to `/Library/Keyboard Layouts` (asks for your password). To update, `git pull` and run it again.
 
-> ⚠️ **Warning:** This method pipes directly to bash. Use Method 1 for better security.
-
-```bash
-curl https://raw.githubusercontent.com/mdminhazulhaque/probhat-macos/master/install.sh | sudo bash
-```
-
----
-
-Enter your password when prompted. The installer will copy the necessary files to `/Library/Keyboard\ Layouts` directory.
-
-**⚠️ Important:** Reboot or log out after installation to apply changes.
+**⚠️ Important:** Log out and back in (or reboot) after installing.
 
 ---
 
 ## 🗑️ Uninstall
 
-### Method 1: Download & Inspect (Recommended)
-
 ```bash
-# Download the uninstall script
-curl -O https://raw.githubusercontent.com/mdminhazulhaque/probhat-macos/master/uninstall.sh
-
-# Inspect the script (optional but recommended)
-cat uninstall.sh
-
-# Run the uninstaller
-sudo bash uninstall.sh
+./uninstall.sh
 ```
-
-### Method 2: One-Line Uninstall
-
-> ⚠️ **Warning:** This method pipes directly to bash. Use Method 1 for better security.
-
-```bash
-curl https://raw.githubusercontent.com/mdminhazulhaque/probhat-macos/master/uninstall.sh | sudo bash
-```
-
----
-
-**⚠️ Important:** Reboot or log out to complete the uninstallation.
 
 ---
 
@@ -135,6 +97,7 @@ curl https://raw.githubusercontent.com/mdminhazulhaque/probhat-macos/master/unin
 - ✅ **Backtick (`)** does not work in Bangla mode — by [@tareqmahmud](https://github.com/tareqmahmud)
 - ✅ **ZWNJ Support** — by [@rabbihossain](https://github.com/rabbihossain)
 - ✅ **Pipe (|) mapping** fixed using [sha256/Ridmik-Keyboard-macOS](https://github.com/sha256/Ridmik-Keyboard-macOS/blob/master/Keyboard/Mappings/probhat.json)
+- ✅ **ড় (Shift+R) typing only ় in Google Keep** — [#4](https://github.com/mdminhazulhaque/probhat-macos/issues/4)
 
 ---
 
